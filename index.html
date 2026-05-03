@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>App del clima</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="img/png" href="/img/favicon/favicon-96x96.png"/>
+  <link rel="icon" type="img/svg+xml" href="/img/favicon/favicon.svg" />
+  <link rel="shortcut icon" href="/img/favicon/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Aplicación del clima" />
+  <link rel="manifest" href="/img/favicon/site.webmanifest" />
+</head>
+
+<body>
+  <div class="container my-5">
+    <h1 class="text-center title">El clima en:</h1>
+    <form class="search-loaction">
+      <input type="text" name="city" placeholder="El clima en?" autocomplete="off"
+        class="form-control text-muted form-rounded p-4 shadow-sm" />
+    </form>
+
+    <div class="card rounded my-3 shadow-lg d-none back-card">
+<div class="forecast-7days my-4">
+  <h3 class="text-center mb-3">Pronóstico de 7 días</h3>
+
+  <div class="row text-center">
+
+    <div class="col-6 col-md-3 col-lg-1 mb-3">
+      <div class="card p-2 shadow-sm">
+        <p>Lun</p>
+        <img src="img/cloud.svg" width="40">
+        <p>30°C</p>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-3 col-lg-1 mb-3">
+      <div class="card p-2 shadow-sm">
+        <p>Mar</p>
+        <img src="img/rain.svg" width="40">
+        <p>28°C</p>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-3 col-lg-1 mb-3">
+      <div class="card p-2 shadow-sm">
+        <p>Mié</p>
+        <img src="img/sun.svg" width="40">
+        <p>32°C</p>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-3 col-lg-1 mb-3">
+      <div class="card p-2 shadow-sm">
+        <p>Jue</p>
+        <img src="img/cloud.svg" width="40">
+        <p>29°C</p>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-3 col-lg-1 mb-3">
+      <div class="card p-2 shadow-sm">
+        <p>Vie</p>
+        <img src="img/storm.svg" width="40">
+        <p>27°C</p>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-3 col-lg-1 mb-3">
+      <div class="card p-2 shadow-sm">
+        <p>Sáb</p>
+        <img src="img/sun.svg" width="40">
+        <p>33°C</p>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-3 col-lg-1 mb-3">
+      <div class="card p-2 shadow-sm">
+        <p>Dom</p>
+        <img src="img/cloud.svg" width="40">
+        <p>31°C</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+      <div class="card-top text-center">
+        <div class="city-name my-3">
+          <p>Honduras</p>
+          <span>...</span>
+        </div>
+        <img src="img/night_image.svg" alt="" class="card-img-top time" />
+      </div>
+
+      <div class="card-body">
+        <div class="card-mid row">
+          <div class="col-8 text-center temp">
+            <span>30&deg;C</span>
+          </div>
+          <div class="col-4 condition-temp">
+            <p class="condition">Tormenta con truenos</p>
+            <p class="high">30&deg;C</p>
+            <p class="low">27&deg;C</p>
+          </div>
+        </div>
+
+        <div class="icon-container card shadow mx-auto">
+          <img src="img/cloud.svg" alt="" />
+        </div>
+
+        <div class="card-bottom px-5 py-4 row">
+          <div class="col text-center">
+            <p>30&deg;C</p>
+            <span>Sensación térmica</span>
+          </div>
+          <div class="col text-center">
+            <p>55%</p>
+            <span>Humedad</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/request.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>
